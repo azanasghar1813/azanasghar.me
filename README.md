@@ -1,83 +1,82 @@
-# Azan Asghar — Developer. Designer. Automator.
+# Azan Asghar
+### Software Developer · Designer · Automator
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Portfolio-Live-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Portfolio-Live-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Available-For%20Work-22C55E?style=for-the-badge](https://img.shields.io/badge/Available-For%20Work-22C55E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Location-Pakistan-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Location-Pakistan-0EA5E9?style=for-the-badge)" /> \</p>
+Building intelligent software, modern digital experiences, and automation that solves real-world problems.
 
-\<h3 align="center">   Building intelligent software, meaningful digital experiences, and automation that works in the real world. \</h3>
-
-\<p align="center">
-&#x20; \<a href="[https://azanasghar.me](https://azanasghar.me)">Portfolio Website\</a> ·
-&#x20; \<a href="[https://github.com/azanasghar1813](https://github.com/azanasghar1813)">GitHub\</a> ·
-&#x20; \<a href="[https://linkedin.com/in/azanasghar](https://linkedin.com/in/azanasghar)">LinkedIn\</a>
-\</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-azanasghar.me-8B5CF6?style=for-the-badge)](https://azanasghar.me)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/azanasghar1813)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/azanasghar)
 
 ---
 
-## About
+## About Me
 
-I'm **Azan Asghar**, a Software Developer, Designer, and Automator based in Lahore, Pakistan.
+I'm **Azan Asghar**, a Software Developer, Designer, and Automator based in Pakistan.
 
-I build smart, secure, and scalable digital solutions that solve real-world problems. My work spans custom web applications, offline-first business software, AI-powered assistants, automation systems, desktop applications, and mobile experiences.
+I build smart, secure, and scalable digital solutions that solve real-world problems. My work spans full-stack web development, business software, AI-powered applications, automation systems, desktop applications, and mobile experiences.
 
-I'm also the founder of [**CoreVex Technologies**](https://corevex.tech), where I focus on building practical software products for businesses, retailers, and growing teams.
+I'm also the founder of **[CoreVex Technologies](https://corevex.tech)**, where I focus on building practical software products for businesses, retailers, and growing teams.
 
-My philosophy is simple:
+> I believe software should do more than look good. It should solve problems, simplify operations, and create real value.
 
-> Software should do more than look good. It should solve problems, simplify operations, and deliver measurable value.
-
-- 🌍 Based in Lahore, Pakistan
+- 🌍 Based in Pakistan
 - 💻 Working with clients worldwide
-- 🚀 Available for freelance projects and professional opportunities
+- 🚀 Open to freelance projects and professional opportunities
 - 🎓 Computer Science Student at ITU Lahore
 - 🏢 Founder of CoreVex Technologies
 
-## What I Build
+---
 
-| Area                 | What I Do                                                       |
-| -------------------- | --------------------------------------------------------------- |
-| Web Development      | Modern, responsive websites and full-stack applications         |
-| Business Software    | POS, billing, inventory, ERP and CRM systems                    |
-| AI & Automation      | AI assistants, intelligent agents and automated workflows       |
-| Desktop Applications | Offline-first Windows and cross-platform applications           |
-| Mobile Development   | Cross-platform applications using Flutter                       |
-| UI/UX Design         | Clean, intuitive and professional product interfaces            |
-| Cybersecurity        | Security testing, application hardening and website management  |
-| Dashboards & Portals | Data-driven dashboards, management systems and custom platforms |
+## What I Do
 
-## Selected Projects
+| Area | Specialization |
+|---|---|
+| 🌐 Web Development | Modern websites and full-stack applications |
+| 💼 Business Software | POS, Billing, Inventory, CRM and ERP solutions |
+| 🤖 AI & Automation | AI assistants, intelligent agents and automated workflows |
+| 🖥️ Desktop Development | Offline-first and cross-platform applications |
+| 📱 Mobile Development | Cross-platform applications using Flutter |
+| 🎨 UI/UX Design | Clean, intuitive and professional interfaces |
+| 🔐 Security | Application security and website management |
+| 📊 Dashboard Development | Business dashboards and management portals |
+
+---
+
+## Featured Projects
 
 ### 01. Karigar PK
 
-A home-services marketplace connecting households with verified skilled professionals across Pakistan.
+A home-services marketplace connecting households with skilled professionals across Pakistan.
 
-**Tech:** React, Vite, Node.js, Express, MongoDB, Flutter
+**Technologies:** React, Vite, Node.js, Express, MongoDB
 
-🔗 [Live Website](https://karigarpk.live)
+🔗 [Visit Website](https://karigarpk.live)
 
-### 02. CoreVex CRM
+### 02. CoreVex Technologies
 
-An offline-first desktop CRM designed to help businesses manage customers, deals, pipelines, and follow-ups without depending on cloud connectivity.
+A software company focused on building practical business solutions, including POS, billing, inventory management, and restaurant software.
 
-**Tech:** Electron, React, SQL.js
+**Focus:** Business Automation, POS, Inventory, Software Products
 
-🔗 [CoreVex Technologies](https://corevex.tech)
+🔗 [Visit Website](https://corevex.tech)
 
 ### 03. Restaurant POS
 
-A desktop-based restaurant management and POS solution featuring billing, inventory, and multi-branch operations.
+A business management solution designed to streamline restaurant operations, billing, inventory, and sales management.
 
-**Tech:** Electron, React, SQLite
+**Technologies:** Electron, React, SQLite
 
 ### 04. Nova AI Assistant
 
-A Jarvis-inspired AI assistant with multilingual capabilities, intelligent responses, and system automation.
+An AI-powered personal assistant featuring intelligent responses, multilingual interaction, and automation capabilities.
 
-**Tech:** Python, OpenRouter API
+**Technologies:** Python, OpenRouter API
 
 ### 05. Taste Hub
 
-A responsive fast-food restaurant website featuring digital menus, product showcases, promotional deals, and direct WhatsApp ordering.
+A modern fast-food website featuring digital menus, product showcases, promotional deals, and WhatsApp ordering.
 
-**Tech:** HTML5, CSS3, JavaScript
+**Technologies:** HTML5, CSS3, JavaScript
 
 🔗 [Live Preview](https://azanasghar1813.github.io)
 
@@ -85,84 +84,71 @@ A responsive fast-food restaurant website featuring digital menus, product showc
 
 ## Technology Stack
 
-### Languages
+### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,js,html,css,dart,mysql](https://skillicons.dev/icons?i=python,cpp,js,html,css,dart,mysql)" />
-\</p>
+![My Skills](https://skillicons.dev/icons?i=cpp,python,js,html,css,dart,mysql)
 
-### Frontend & Mobile
+### Frontend & Mobile Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,flutter,wordpress,figma](https://skillicons.dev/icons?i=react,vite,flutter,wordpress,figma)" />
-\</p>
+![My Skills](https://skillicons.dev/icons?i=react,vite,flutter,wordpress,figma,tailwind)
 
 ### Backend & Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,supabase](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,supabase)" />
-\</p>
+![My Skills](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,supabase)
 
 ### Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,pycharm,linux](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,pycharm,linux)" />
-\</p>
+![My Skills](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,pycharm,linux)
 
-### Additional Technologies
+### Other Technologies
 
 - Electron & SQLite
-- REST APIs
+- REST API Development
+- AI Integration & Automation
 - OpenRouter API
-- Kali Linux
-- Automation & AI Agents
-- Website Deployment & Server Management
+- Website Deployment
+- Server Management
+- Nginx & Apache
 
 ---
 
-## My Development Approach
+## How I Work
 
-I believe in building software through a structured process:
+My development process focuses on building solutions that are practical, reliable, and maintainable.
 
-1. **Discover** — Understand the problem, requirements, and business objectives.
-2. **Design** — Plan the architecture and create intuitive user experiences.
-3. **Develop** — Build scalable, maintainable, and functional solutions.
-4. **Test** — Validate performance, functionality, and security.
-5. **Deploy** — Launch production-ready applications.
-6. **Maintain** — Improve, optimize, and support the product over time.
+1. **Understand** — Identify the problem and business requirements.
+2. **Plan** — Define the architecture, functionality, and user experience.
+3. **Design** — Create clean and intuitive interfaces.
+4. **Develop** — Build functional and scalable applications.
+5. **Test** — Validate functionality, performance, and reliability.
+6. **Deploy** — Deliver production-ready solutions.
 
 ---
 
-## Portfolio Highlights
+## GitHub Statistics
 
-| Metric                 | Achievement |
-| ---------------------- | ----------: |
-| Projects Shipped       |         10+ |
-| Software Modules Built |         50+ |
-| Development Platforms  |           3 |
-| Core Focus Areas       |           8 |
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=azanasghar1813&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=azanasghar1813&layout=compact&theme=transparent&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=azanasghar1813&theme=transparent&hide_border=true)
 
 ---
 
 ## Let's Connect
 
-Have an idea, a business challenge, or a project that needs a developer?
+Have an idea, a project, or a business challenge? Let's build something meaningful.
 
-I'm always interested in collaborating with individuals, startups, and businesses worldwide.
-
-\<p>
-&#x20; \<a href="[https://azanasghar.me](https://azanasghar.me)">🌐 Portfolio\</a>\<br/>
-&#x20; \<a href="mailto\:azan\@corevex.tech">📧 Email\</a>\<br/>
-&#x20; \<a href="[https://linkedin.com/in/azanasghar](https://linkedin.com/in/azanasghar)">💼 LinkedIn\</a>\<br/>
-&#x20; \<a href="[https://github.com/azanasghar1813](https://github.com/azanasghar1813)">💻 GitHub\</a>\<br/>
-&#x20; \<a href="[https://x.com/AzanAsghar73](https://x.com/AzanAsghar73)">𝕏 X / Twitter\</a>\<br/>
-&#x20; \<a href="[https://corevex.tech](https://corevex.tech)">🏢 CoreVex Technologies\</a>
-\</p>
+| Platform | Link |
+|---|---|
+| 🌐 Portfolio | [azanasghar.me](https://azanasghar.me) |
+| 💻 GitHub | [github.com/azanasghar1813](https://github.com/azanasghar1813) |
+| 💼 LinkedIn | [linkedin.com/in/azanasghar](https://linkedin.com/in/azanasghar) |
+| 🏢 CoreVex | [corevex.tech](https://corevex.tech) |
+| 𝕏 Twitter | [@AzanAsghar73](https://x.com/AzanAsghar73) |
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Designed with purpose. Built with code. Driven by innovation.\</strong>
-&#x20; \<br/>\<br/>
-&#x20; © 2026 Azan Asghar. All rights reserved.
-\</p>
+### Designed with purpose. Built with code. Driven by innovation.
+
+*© 2026 Azan Asghar. All rights reserved.*
