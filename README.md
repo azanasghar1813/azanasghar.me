@@ -1,89 +1,168 @@
-# Azan Asghar — New Personal Portfolio
+# Azan Asghar — Developer. Designer. Automator.
 
-A complete, ready-to-deploy single-page portfolio for **Azan Asghar**
-(Software Developer & Cyber Expert, founder of CoreVex).
+\<p align="center">   \<img src="[https://img.shields.io/badge/Portfolio-Live-8B5CF6?style=for-the-badge](https://img.shields.io/badge/Portfolio-Live-8B5CF6?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Available-For%20Work-22C55E?style=for-the-badge](https://img.shields.io/badge/Available-For%20Work-22C55E?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Location-Pakistan-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Location-Pakistan-0EA5E9?style=for-the-badge)" /> \</p>
 
-## What this is — and what it is not
+\<h3 align="center">   Building intelligent software, meaningful digital experiences, and automation that works in the real world. \</h3>
 
-- **Same design language as the reference you liked:** light theme,
-  Anton display headings, Segoe UI body text, IBM Plex Mono kickers,
-  Caveat script eyebrow, white / `#0a0a0a` / `#efefec` palette,
-  24px rounded cards, floating pill navbar, numbered sections
-  (01–09), scrolling stack marquees, automation pipeline and a
-  playable tic-tac-toe finale.
-- **Same section structure:** hero → about → problems → services →
-  selected work → person → design → process → stack → automation →
-  contact → footer game.
-- **NOT a copy of the other person's portfolio:** his name, his
-  writing and his photos are not in here. Every word of copy is
-  Azan's own — taken from azanasghar.me and CoreVex (Karigar PK,
-  Nova AI Assistant, CoreVex CRM, Dubai Food POS, Service Booking
-  App, Zynk 3D Editor, Chess, Database Projects). Copying someone
-  else's identity onto your own site would hurt you, not help you.
+\<p align="center">
+&#x20; \<a href="[https://azanasghar.me](https://azanasghar.me)">Portfolio Website\</a> ·
+&#x20; \<a href="[https://github.com/azanasghar1813](https://github.com/azanasghar1813)">GitHub\</a> ·
+&#x20; \<a href="[https://linkedin.com/in/azanasghar](https://linkedin.com/in/azanasghar)">LinkedIn\</a>
+\</p>
 
-## Files
+---
 
-| File | What it does |
-|---|---|
-| `index.html` | The whole page: all sections, content, contact form, game board |
-| `styles.css` | All styling, from the design tokens (colours, fonts, radii, shadows) |
-| `script.js` | Loader counter, mobile nav, scroll reveals, contact mailto, tic-tac-toe AI |
-| `assets/images/azan1.png` | **You add this** — hero photo (transparent PNG) |
-| `assets/images/azan2.png` | **You add this** — about + person photo (transparent PNG) |
+## About
 
-No build step, no framework, no npm install. It is plain HTML/CSS/JS.
+I'm **Azan Asghar**, a Software Developer, Designer, and Automator based in Lahore, Pakistan.
 
-## Run it locally
+I build smart, secure, and scalable digital solutions that solve real-world problems. My work spans custom web applications, offline-first business software, AI-powered assistants, automation systems, desktop applications, and mobile experiences.
 
-Option 1 — just double-click `index.html`.
+I'm also the founder of [**CoreVex Technologies**](https://corevex.tech), where I focus on building practical software products for businesses, retailers, and growing teams.
 
-Option 2 — a local server (recommended, fonts load the same as live):
+My philosophy is simple:
 
-```bash
-cd azan-portfolio
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
+> Software should do more than look good. It should solve problems, simplify operations, and deliver measurable value.
 
-## Deploy it (pick one)
+- 🌍 Based in Lahore, Pakistan
+- 💻 Working with clients worldwide
+- 🚀 Available for freelance projects and professional opportunities
+- 🎓 Computer Science Student at ITU Lahore
+- 🏢 Founder of CoreVex Technologies
 
-**Cloudflare Pages (matches the reference site's hosting):**
-Dashboard → Pages → Create → Upload assets → drag this whole folder in.
+## What I Build
 
-**Vercel:** `vercel` in this folder, or drag the folder into vercel.com/new.
+| Area                 | What I Do                                                       |
+| -------------------- | --------------------------------------------------------------- |
+| Web Development      | Modern, responsive websites and full-stack applications         |
+| Business Software    | POS, billing, inventory, ERP and CRM systems                    |
+| AI & Automation      | AI assistants, intelligent agents and automated workflows       |
+| Desktop Applications | Offline-first Windows and cross-platform applications           |
+| Mobile Development   | Cross-platform applications using Flutter                       |
+| UI/UX Design         | Clean, intuitive and professional product interfaces            |
+| Cybersecurity        | Security testing, application hardening and website management  |
+| Dashboards & Portals | Data-driven dashboards, management systems and custom platforms |
 
-**GitHub Pages:** push this folder to a repo → Settings → Pages →
-Deploy from branch → root folder.
+## Selected Projects
 
-**Netlify Drop:** drag the folder onto app.netlify.com/drop.
+### 01. Karigar PK
 
-After deploy, point your domain at it (Cloudflare Pages: Custom domains
-→ add `azanasghar.me`), or keep the `*.pages.dev` address.
+A home-services marketplace connecting households with verified skilled professionals across Pakistan.
 
-## Customise before you publish (5 minutes)
+**Tech:** React, Vite, Node.js, Express, MongoDB, Flutter
 
-1. **Your photo:** hero photo → `assets/images/azan1.png`, about + person photo → `assets/images/azan2.png` (transparent PNGs). Until then the sections show clean light panels with your "AA" initials — nothing breaks.
-2. **Contact form:** right now submitting opens the visitor's email
-   app addressed to azan@corevex.tech. For a hosted form that
-   works without an email app, sign up free at Formspree, then in
-   `index.html` change `<form id="contactForm">` to
-   `<form action="https://formspree.io/f/YOUR_ID" method="POST">`
-   and delete the mailto handler in `script.js` (the "Contact form"
-   block).
-3. **Links:** GitHub (`github.com/azanasghar1813`), WhatsApp
-   (`wa.me/923427066034`), CoreVex and email are already yours. Add
-   LinkedIn/X links in the footer if you want them — they were left
-   out rather than guessed.
-4. **Work cards:** edit the `#work` section in `index.html` — each
-   card is one `<article class="work-card">`. Add a real screenshot
-   by replacing the emoji thumb div with an `<img>`.
-5. **Design gallery:** the three mockups are pure CSS placeholders.
-   Replace them with screenshots of your real dashboards when ready.
+🔗 [Live Website](https://karigarpk.live)
 
-## Checklist before going live
+### 02. CoreVex CRM
 
-- [ ] Photos added: assets/images/azan1.png and assets/images/azan2.png
-- [ ] Form connected (Formspree) or mailto confirmed
-- [ ] Every project card checked against your real status
-- [ ] Opened once on a real phone (mobile menu + game board)
-- [ ] Old azanasghar.me content backed up before replacing it
+An offline-first desktop CRM designed to help businesses manage customers, deals, pipelines, and follow-ups without depending on cloud connectivity.
+
+**Tech:** Electron, React, SQL.js
+
+🔗 [CoreVex Technologies](https://corevex.tech)
+
+### 03. Restaurant POS
+
+A desktop-based restaurant management and POS solution featuring billing, inventory, and multi-branch operations.
+
+**Tech:** Electron, React, SQLite
+
+### 04. Nova AI Assistant
+
+A Jarvis-inspired AI assistant with multilingual capabilities, intelligent responses, and system automation.
+
+**Tech:** Python, OpenRouter API
+
+### 05. Taste Hub
+
+A responsive fast-food restaurant website featuring digital menus, product showcases, promotional deals, and direct WhatsApp ordering.
+
+**Tech:** HTML5, CSS3, JavaScript
+
+🔗 [Live Preview](https://azanasghar1813.github.io)
+
+---
+
+## Technology Stack
+
+### Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,js,html,css,dart,mysql](https://skillicons.dev/icons?i=python,cpp,js,html,css,dart,mysql)" />
+\</p>
+
+### Frontend & Mobile
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,flutter,wordpress,figma](https://skillicons.dev/icons?i=react,vite,flutter,wordpress,figma)" />
+\</p>
+
+### Backend & Databases
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,supabase](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,supabase)" />
+\</p>
+
+### Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,pycharm,linux](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,pycharm,linux)" />
+\</p>
+
+### Additional Technologies
+
+- Electron & SQLite
+- REST APIs
+- OpenRouter API
+- Kali Linux
+- Automation & AI Agents
+- Website Deployment & Server Management
+
+---
+
+## My Development Approach
+
+I believe in building software through a structured process:
+
+1. **Discover** — Understand the problem, requirements, and business objectives.
+2. **Design** — Plan the architecture and create intuitive user experiences.
+3. **Develop** — Build scalable, maintainable, and functional solutions.
+4. **Test** — Validate performance, functionality, and security.
+5. **Deploy** — Launch production-ready applications.
+6. **Maintain** — Improve, optimize, and support the product over time.
+
+---
+
+## Portfolio Highlights
+
+| Metric                 | Achievement |
+| ---------------------- | ----------: |
+| Projects Shipped       |         10+ |
+| Software Modules Built |         50+ |
+| Development Platforms  |           3 |
+| Core Focus Areas       |           8 |
+
+---
+
+## Let's Connect
+
+Have an idea, a business challenge, or a project that needs a developer?
+
+I'm always interested in collaborating with individuals, startups, and businesses worldwide.
+
+\<p>
+&#x20; \<a href="[https://azanasghar.me](https://azanasghar.me)">🌐 Portfolio\</a>\<br/>
+&#x20; \<a href="mailto\:azan\@corevex.tech">📧 Email\</a>\<br/>
+&#x20; \<a href="[https://linkedin.com/in/azanasghar](https://linkedin.com/in/azanasghar)">💼 LinkedIn\</a>\<br/>
+&#x20; \<a href="[https://github.com/azanasghar1813](https://github.com/azanasghar1813)">💻 GitHub\</a>\<br/>
+&#x20; \<a href="[https://x.com/AzanAsghar73](https://x.com/AzanAsghar73)">𝕏 X / Twitter\</a>\<br/>
+&#x20; \<a href="[https://corevex.tech](https://corevex.tech)">🏢 CoreVex Technologies\</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<strong>Designed with purpose. Built with code. Driven by innovation.\</strong>
+&#x20; \<br/>\<br/>
+&#x20; © 2026 Azan Asghar. All rights reserved.
+\</p>
